@@ -1,51 +1,49 @@
-# Hi, I'm Lakshmi 👋
+# Hi 👋 I'm Lakshmi Prasanna
 
-**AI/ML Engineer** with 5+ years building production machine learning, NLP, and Generative AI systems in regulated industries — healthcare, financial services, and aviation.
+### AI/ML Engineer | Generative AI | LLMs | RAG | MLOps
 
-Specialized in **RAG pipelines, LLMOps, fraud/risk modeling, multi-agent systems, and end-to-end MLOps** on Azure and AWS.
+I'm an AI/ML Engineer with 3+ years of experience building and deploying production-scale machine learning and Generative AI systems.
 
-📫 lakshmiprasanna224812@gmail.com · [LinkedIn](https://www.linkedin.com/in/lakshmi-prasanna8)
+My work focuses on **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), NLP, Deep Learning, MLOps, and scalable AI infrastructure**.
 
----
+🎓 M.S. in Artificial Intelligence — University of North Texas
 
-## 🚀 Featured Projects
+## 💻 Technical Skills
 
-### 🔍 [Enterprise RAG Pipeline](https://github.com/lakshmi-prasanna-8/enterprise-rag-pipeline)
-Production RAG system — LangChain, FAISS/Pinecone, FastAPI, MLflow, RAGAS evaluation, and Prometheus monitoring. Includes drift detection and cost-optimized prompt construction.
+**AI/ML:** PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM, Hugging Face Transformers, BERT, LLaMA
 
-`LangChain` `FAISS` `Pinecone` `FastAPI` `MLflow` `RAGAS`
+**Generative AI:** LLMs, RAG, LangChain, LlamaIndex, GPT-4, PEFT/LoRA, Prompt Engineering
 
-### 💳 [Fraud Detection + MLOps](https://github.com/lakshmi-prasanna-8/fraud-detection-mlops)
-XGBoost + LightGBM ensemble for fraud/AML detection with SMOTE oversampling, SHAP explainability, and MLflow experiment tracking. 97% precision on imbalanced data.
+**MLOps:** MLflow, Airflow, Kubeflow, Docker, Kubernetes, NVIDIA Triton, Evidently AI
 
-`XGBoost` `LightGBM` `SHAP` `MLflow` `FastAPI`
+**Data Engineering:** Apache Spark, PySpark, Kafka, Snowflake, Databricks
 
-### 🏥 [Clinical NLP Pipeline](https://github.com/lakshmi-prasanna-8/clinical-nlp-pipeline)
-Extracts 15+ structured medical entity types from clinical notes using biomedical NER (Hugging Face Transformers), with HIPAA-aware PHI redaction and prior-authorization automation.
+**Cloud:** AWS, SageMaker, Azure, GCP, Oracle Cloud Infrastructure
 
-`BERT` `spaCy` `Hugging Face` `HIPAA`
+**Programming:** Python, SQL, Scala, Bash
 
-### 🤖 [Agentic Support Triage](https://github.com/lakshmi-prasanna-8/agentic-support-triage)
-LangGraph multi-agent system — router agent classifies tickets, specialist agents resolve them, with a live agent-trace console UI. Runs free in mock mode.
+**Databases & APIs:** PostgreSQL, MongoDB, Redis, Elasticsearch, FastAPI, REST APIs, GraphQL
 
-`LangGraph` `Multi-Agent` `FastAPI`
+## 🎓 Education
 
----
+**Master of Science in Artificial Intelligence**  
+University of North Texas
 
-## 🛠️ Tech Stack
+**Bachelor of Engineering in Computer Science**  
+Stanley College of Engineering & Technology for Women
 
-**GenAI & LLMs:** LangChain · LangGraph · RAG · Prompt Engineering · OpenAI · Azure OpenAI · Hugging Face
+## 🏆 Certifications
 
-**ML & NLP:** TensorFlow · PyTorch · Scikit-learn · XGBoost · BERT · SHAP/LIME
+- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- AI For Everyone — DeepLearning.AI
+- Python for Data Science, AI & Development — IBM
+- Google Data Analytics Professional Certificate
 
-**MLOps & Cloud:** MLflow · Apache Airflow · Azure ML · AWS SageMaker · Docker · Kubernetes
+## 📫 Connect With Me
 
-**Data Engineering:** Python · PySpark · Kafka · FastAPI · PostgreSQL
+**LinkedIn:** linkedin.com/in/prasanna-v08
 
----
+📍 Denton, Texas
 
-## 📜 Certifications
-- AWS Certified ML Specialty
-- Azure AI Engineer Associate
-- Google Cloud Professional ML Engineer
-- Oracle Cloud Infrastructure — Generative AI Professional
+💡 Interested in AI/ML Engineering, Generative AI, LLM, RAG, Applied AI and MLOps opportunities.
