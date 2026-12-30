@@ -1,4 +1,4 @@
-# Hi, I'm Lakshmi Prasanna Valdas 👋
+# Hi, I'm Lakshmi Prasanna 👋
 
 **AI/ML Engineer | Machine Learning · Agentic AI · Generative AI · RAG · MLOps**
 
@@ -12,7 +12,7 @@ I build production-grade machine learning systems across healthcare, financial s
 - **Morgan Stanley — AI/ML Engineer** (Aug 2025 – Mar 2026): Financial document intelligence, LLaMA fine-tuning, low-latency model serving, model observability, and model risk governance.
 - **Dell Technologies — Machine Learning Engineer** (Jun 2021 – Jul 2023): Recommendation systems, support-ticket NLP, predictive maintenance, feature engineering, and ML deployment.
 
-## Selected resume projects
+## Projects
 
 - **Multimodal Financial Document Intelligence & QA:** Hybrid Pinecone/BM25 retrieval and Cohere Rerank across 400+ annual reports. Top-5 answer precision improved from 0.61 to 0.80 on a 120-query benchmark.
 - **Real-Time Enterprise Anomaly & Fraud Detection Engine:** Kafka and Spark Streaming at 1,200 events/second; PyTorch autoencoder with 0.94 PR-AUC and sub-15ms inference via Redis.
